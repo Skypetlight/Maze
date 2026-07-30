@@ -1,13 +1,4 @@
 /**
- * @fileOverview Módulo que permite realizar acciones de servicio general.
- * @module Utilidades
- * @author Andrés Hernández Bravo <andreshdezb@hotmail.com>
- * @author Jose Joaquín Rojas Cortés <josejrojasc@hotmail.es>
- * @author Alejandro Vega Lacayo <vega_alejandro8@hotmail.com>
- * @author Javier Zamora Calvo <jazccr@hotmail.com>
- */
- 
-/**
  * Crea una copia del arreglo que recibe como parametro con el valor adicional que se le indico
  * @param {array} a- Array por copiar
  * @param {number} n- Valor por añadir al array copiado

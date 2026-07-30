@@ -1,12 +1,3 @@
-/**
- * @fileOverview Módulo que define Matriz al servidor para que este pueda hacer uso de Matrices.
- * @module Matriz
- * @author Andrés Hernández Bravo <andreshdezb@hotmail.com>
- * @author Jose Joaquín Rojas Cortés <josejrojasc@hotmail.es>
- * @author Alejandro Vega Lacayo <vega_alejandro8@hotmail.com>
- * @author Javier Zamora Calvo <jazccr@hotmail.com>
- */
-
 /** Objeto Matriz */
 class Matriz {
     /**
